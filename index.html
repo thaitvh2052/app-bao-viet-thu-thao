@@ -23,5 +23,5 @@ menu.innerHTML=cats.map((c,i)=>'<div onclick="document.querySelectorAll(\'.card\
 ham.addEventListener('pointerenter',function(){ham.style.background='#e6f2ff';ham.style.transform='scale(1.12)'});
 ham.addEventListener('pointerleave',function(){ham.style.background='none';ham.style.transform='scale(1)'});
 ham.addEventListener('pointerdown',function(e){e.preventDefault();menu.style.display=menu.style.display=='block'?'none':'block';ham.style.background='#cfe8ff'});
-document.addEventListener('pointerup',function(e){if(!menu.contains(e.target)&&e.target!==ham)menu.style.display='none'});
-</script></body></html>
+
+</script><input id="avatarFile" type="file" accept="image/*" style="display:none"><script>var av=document.querySelector(".avatar-thu-thao"),af=document.getElementById("avatarFile"),timer;if(av){av.addEventListener("pointerdown",function(){timer=setTimeout(function(){af.click()},600)});av.addEventListener("pointerup",function(){clearTimeout(timer)});af.onchange=function(){var f=af.files[0];if(!f)return;var r=new FileReader();r.onload=function(){av.src=r.result};r.readAsDataURL(f)}}</script></body></html>
